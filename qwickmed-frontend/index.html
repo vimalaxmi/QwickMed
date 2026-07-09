@@ -1,0 +1,315 @@
+<!-- Chosen Palette: Emerald & Teal with Warm Neutrals -->
+<!-- Application Structure Plan: The application is structured as a single-page application (SPA) with distinct sections for "Products," "Cart," "Payment," "Upload Prescription," "Orders," and "Track Order," accessible via a top navigation bar. A "Login/Register" section handles user authentication. This structure was chosen to provide a clear, intuitive user flow for an online pharmacy: browse products, add to cart, checkout/pay, view orders, track specific orders, or upload prescriptions. It prioritizes task-oriented navigation over a traditional report-like chapter structure, making core functionalities immediately accessible and preventing deep nested navigation. -->
+<!-- Visualization & Content Choices:
+- Products Section: Displays a list of products. Goal: Inform/Browse. Viz/Presentation: Product cards with key details (name, unit, company, stock, MRP). Interaction: "Add to Cart" button. Justification: Provides a clear overview of available items, with direct action. Method: HTML structure with dynamic JS rendering.
+- Cart Section: Shows selected items and total. Goal: Inform/Manage. Viz/Presentation: List of cart items with quantity controls. Interaction: Increase/decrease quantity, remove item, "Proceed to Checkout" button. Justification: Allows users to review and modify their order before payment. Method: HTML structure with dynamic JS rendering.
+- Payment Section: Handles simulated payment. Goal: Process. Viz/Presentation: Order summary, radio buttons for payment methods, "Confirm Payment" button. Interaction: Select method, confirm payment (simulated). Justification: Guides user through the final step of the purchase flow. Method: HTML form with JS handling.
+- Orders Section: Lists past orders. Goal: Inform/Review. Viz/Presentation: Order cards with ID, status, date, total, and item list. Interaction: None beyond viewing. Justification: Provides a record of user's past purchases. Method: HTML structure with dynamic JS rendering.
+- Track Order Section: Allows searching a specific order. Goal: Inform/Track. Viz/Presentation: Input field for Order ID, display area for tracking results. Interaction: Submit form to get order details. Justification: Enables users to check the status of a specific order. Method: HTML form with dynamic JS rendering.
+- Login/Register Section: Manages user authentication. Goal: Authenticate. Viz/Presentation: Switchable forms for login/register, status messages. Interaction: Form submission. Justification: Essential for personalized features like cart persistence and order history. Method: HTML forms with JS handling.
+- General Textual Content: Introductions for each section, messages for success/error states. Goal: Inform/Guide. Viz/Presentation: Standard text. Interaction: None. Justification: Provides context and feedback to the user. Method: HTML paragraphs/divs.
+- Charts: Not directly used for the primary product/order data, as the report data structure is more suited for list/card views and direct quantity representation. Charts like bar/line would be an overcomplication given the current data; simple numeric displays are clearer.
+- Icons: Used for navigation and general UI enhancement (e.g., cart, user, upload, payment methods). Goal: Enhance Usability/Visual Appeal. Viz/Presentation: Font Awesome icons. Justification: Improves navigation clarity and adds visual appeal.
+- Images: Placeholder images for products. Goal: Visual representation. Viz/Presentation: `<img>` tags with placeholder URLs. Justification: Provides a visual cue for each product.
+CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedBuy - Your Online Pharmacy</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Firebase SDK -->
+    <!-- TODO: Replace with your app's Firebase project configuration -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-messaging-compat.js"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Custom styles for Inter font and general body styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5; /* Light grey background */
+            color: #333;
+        }
+
+        /* Utility classes for better responsiveness and aesthetics */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        /* Custom scrollbar for aesthetic purposes */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #a7f3d0; /* Tailwind emerald-200 */
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6ee7b7; /* Tailwind emerald-300 */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-lg py-4 px-6 rounded-b-2xl">
+        <div class="container flex justify-between items-center flex-wrap">
+            <!-- Website Logo/Title -->
+            <a href="#" class="text-3xl font-extrabold flex items-center space-x-2">
+                <i class="fas fa-prescription-bottle-alt text-4xl"></i>
+                <span>MedBuy</span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex space-x-6 md:space-x-8 text-lg font-medium">
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="products">Products</a></li>
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="upload-prescription">Prescription</a></li>
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="cart">Cart (<span id="cart-item-count">0</span>)</a></li>
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="orders">Orders</a></li>
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="track-order">Track</a></li>
+                    <li><a href="#" class="hover:text-emerald-200 transition-colors duration-300 nav-link" data-target="login"><i class="fas fa-user-circle"></i> Login/Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow container mt-8 mb-12">
+        <!-- Login/Register Page -->
+        <section id="login" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 id="auth-heading" class="text-4xl font-bold text-center text-teal-700 mb-8">Login or Register</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Enter your mobile number to receive a One-Time Password (OTP) for secure access.</p>
+            <div class="max-w-md mx-auto">
+                <!-- Phone Auth Form -->
+                <form id="phone-auth-form" class="space-y-6">
+                    <div>
+                        <label for="phone-number" class="block text-gray-700 text-lg font-medium mb-2">Mobile Number</label>
+                        <input type="tel" id="phone-number" name="mobile" class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-lg" placeholder="Enter your 10-digit mobile number" required>
+                    </div>
+                    <button type="submit" id="send-otp-btn" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md">Send OTP</button>
+                </form>
+
+                <!-- OTP Verification Form (hidden by default) -->
+                <form id="otp-verify-form" class="space-y-6 hidden">
+                    <div>
+                        <label for="otp-code" class="block text-gray-700 text-lg font-medium mb-2">Enter OTP</label>
+                        <input type="text" id="otp-code" name="otp" class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-lg" placeholder="Enter the 6-digit code" required>
+                    </div>
+                    <button type="submit" id="verify-otp-btn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md">Verify OTP & Login</button>
+                </form>
+                <div id="auth-message" class="mt-6 text-center text-red-600 font-semibold hidden"></div>
+            </div>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products" class="page bg-white p-8 rounded-lg shadow-xl">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Our Products</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Explore our extensive range of medicines and healthcare products. Click "Add to Cart" to select items you wish to purchase.</p>
+             <!-- Search and Filter Bar -->
+            <div class="mb-8 flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0 md:space-x-4">
+                <input type="text" id="product-search" placeholder="Search products by name, company, or category..." class="w-full md:flex-1 px-5 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-lg">
+                <select id="category-filter" class="w-full md:w-auto px-5 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-lg bg-white">
+                    <option value="">All Categories</option>
+                    <!-- Categories will be dynamically loaded here by JavaScript -->
+                </select>
+            </div>
+
+            <!-- Category Carousel -->
+            <div class="relative mb-8">
+                <div id="category-carousel-track" class="flex overflow-x-scroll no-scrollbar py-2 space-x-4">
+                    <!-- Category cards will be dynamically loaded here by JavaScript -->
+                </div>
+                <button class="carousel-btn prev-btn absolute left-0 top-1/2 -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full shadow-lg z-10 opacity-75 hover:opacity-100 transition-opacity">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn absolute right-0 top-1/2 -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full shadow-lg z-10 opacity-75 hover:opacity-100 transition-opacity">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+
+            <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Products will be dynamically loaded here by JavaScript -->
+            </div>
+
+            <!-- Pagination Controls -->
+            <div id="pagination-controls" class="mt-8 flex justify-center items-center space-x-4 hidden">
+                <button id="prev-page-btn" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed">Previous</button>
+                <span id="page-info" class="text-lg font-semibold text-gray-700">Page 1 of 1</span>
+                <button id="next-page-btn" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed">Next</button>
+            </div>
+        </section>
+
+        <!-- Cart Page -->
+        <section id="cart" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Your Shopping Cart</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Review your selected items. Adjust quantities or remove items before proceeding to checkout.</p>
+            <div id="cart-items" class="space-y-6">
+                <!-- Cart items will be dynamically loaded here by JavaScript -->
+            </div>
+            <div id="cart-summary" class="mt-8 pt-6 border-t border-gray-200 flex justify-between items-center text-3xl font-bold text-teal-800">
+                <span>Total:</span>
+                <span id="cart-total">₹0.00</span>
+            </div>
+            <div class="mt-8 flex justify-end">
+                <button id="checkout-button" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md disabled:opacity-50 disabled:cursor-not-allowed" disabled>Proceed to Checkout</button>
+            </div>
+            <div id="checkout-message" class="mt-4 text-center text-green-600 font-semibold hidden"></div>
+        </section>
+
+        <!-- Payment Page -->
+        <section id="payment" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Complete Your Payment</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Select your preferred payment method to finalize your order. Your order details are provided below.</p>
+            <div class="max-w-md mx-auto">
+                <div class="bg-gray-100 p-6 rounded-lg text-center mb-6">
+                    <p class="text-xl text-gray-700 font-medium mb-2">Order ID: <span id="payment-order-id" class="font-semibold text-teal-800"></span></p>
+                    <p class="text-3xl text-gray-800 font-bold">Total Amount: <span id="payment-total" class="font-extrabold text-emerald-700">₹0.00</span></p>
+                </div>
+
+                <h3 class="text-2xl font-bold text-teal-700 mb-4">Choose Payment Method:</h3>
+                <form id="payment-form" class="space-y-4">
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-200 cursor-pointer hover:bg-gray-100 transition-colors duration-200">
+                        <input type="radio" id="payment-card" name="paymentMethod" value="Card" class="form-radio h-5 w-5 text-emerald-600 focus:ring-emerald-500" checked>
+                        <label for="payment-card" class="ml-3 text-lg font-medium text-gray-700 flex items-center">
+                            <i class="fas fa-credit-card mr-2 text-xl"></i>Credit/Debit Card
+                        </label>
+                    </div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-200 cursor-pointer hover:bg-gray-100 transition-colors duration-200">
+                        <input type="radio" id="payment-upi" name="paymentMethod" value="UPI" class="form-radio h-5 w-5 text-emerald-600 focus:ring-emerald-500">
+                        <label for="payment-upi" class="ml-3 text-lg font-medium text-gray-700 flex items-center">
+                            <i class="fas fa-qrcode mr-2 text-xl"></i>UPI (Google Pay, PhonePe, Paytm)
+                        </label>
+                    </div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-200 cursor-pointer hover:bg-gray-100 transition-colors duration-200">
+                        <input type="radio" id="payment-netbanking" name="paymentMethod" value="NetBanking" class="form-radio h-5 w-5 text-emerald-600 focus:ring-emerald-500">
+                        <label for="payment-netbanking" class="ml-3 text-lg font-medium text-gray-700 flex items-center">
+                            <i class="fas fa-bank mr-2 text-xl"></i>Net Banking
+                        </label>
+                    </div>
+                    <div class="flex items-center bg-gray-50 p-4 rounded-lg border border-gray-200 cursor-pointer hover:bg-gray-100 transition-colors duration-200">
+                        <input type="radio" id="payment-cod" name="paymentMethod" value="COD" class="form-radio h-5 w-5 text-emerald-600 focus:ring-emerald-500">
+                        <label for="payment-cod" class="ml-3 text-lg font-medium text-gray-700 flex items-center">
+                            <i class="fas fa-hand-holding-usd mr-2 text-xl"></i>Cash on Delivery
+                        </label>
+                    </div>
+
+                    <button type="submit" id="confirm-payment-button" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md mt-6">Confirm Payment</button>
+                    <div id="payment-message" class="mt-4 text-center font-semibold hidden"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Upload Prescription Page -->
+        <section id="upload-prescription" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Upload Your Prescription</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Please upload a clear image or PDF of your prescription. Our team will review it and process your order.</p>
+            <div class="max-w-md mx-auto text-center">
+                <div class="border-2 border-dashed border-gray-300 rounded-lg p-8 flex flex-col items-center justify-center">
+                    <i class="fas fa-cloud-upload-alt text-6xl text-gray-400 mb-4"></i>
+                    <input type="file" id="prescription-file" accept="image/*,.pdf" class="hidden">
+                    <label for="prescription-file" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg cursor-pointer transition-all duration-300 transform hover:scale-105 shadow-md">
+                        Choose File
+                    </label>
+                    <span id="file-name" class="mt-4 text-gray-600 text-lg">No file chosen</span>
+                </div>
+                <button id="upload-button" class="mt-8 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md disabled:opacity-50 disabled:cursor-not-allowed" disabled>Upload Prescription</button>
+                <div id="upload-message" class="mt-4 text-center text-green-600 font-semibold hidden"></div>
+            </div>
+        </section>
+
+        <!-- Orders Page -->
+        <section id="orders" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Your Orders</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">View the status and details of all your past and current orders. Each order card provides a summary of your purchase.</p>
+            <div id="order-list" class="space-y-6">
+                <p class="text-center text-gray-600 text-lg">You have no past orders.</p>
+                <!-- Dynamic order list will go here -->
+            </div>
+        </section>
+
+        <!-- Track Order Page -->
+        <section id="track-order" class="page bg-white p-8 rounded-lg shadow-xl hidden">
+            <h2 class="text-4xl font-bold text-center text-teal-700 mb-8">Track Your Order</h2>
+            <p class="text-center text-gray-700 text-lg mb-6">Enter your unique Order ID below to get real-time updates on its delivery status.</p>
+            <div class="max-w-md mx-auto">
+                <form id="track-order-form" class="space-y-6">
+                    <div>
+                        <label for="order-id" class="block text-gray-700 text-lg font-medium mb-2">Order ID</label>
+                        <input type="text" id="order-id" name="orderId" class="w-full px-5 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-transparent text-lg" placeholder="Enter your order ID" required>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 text-xl shadow-md">Track Order</button>
+                </form>
+                <div id="tracking-result" class="mt-8 p-6 bg-gray-50 rounded-lg hidden">
+                    <h3 class="text-2xl font-bold text-teal-700 mb-4">Order Details:</h3>
+                    <p class="text-gray-700 text-lg mb-2">Order ID: <span id="track-order-id" class="font-semibold"></span></p>
+                    <p class="text-gray-700 text-lg mb-2">Status: <span id="track-order-status" class="font-semibold text-blue-600"></span></p>
+                    <p class="text-gray-700 text-lg">Estimated Delivery: <span id="track-order-delivery" class="font-semibold"></span></p>
+                </div>
+                <div id="track-message" class="mt-4 text-center text-red-600 font-semibold hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white py-8 px-6 mt-auto rounded-t-2xl shadow-inner">
+        <div class="container grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <!-- About Us -->
+            <div>
+                <h3 class="text-2xl font-bold text-emerald-400 mb-4">About MedBuy</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Your trusted online pharmacy, delivering quality medicines and healthcare products right to your doorstep.
+                    We prioritize your health and convenience.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-2xl font-bold text-emerald-400 mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300">Privacy Policy</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300">Terms of Service</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300">FAQ</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info / Social Media -->
+            <div>
+                <h3 class="text-2xl font-bold text-emerald-400 mb-4">Contact Us</h3>
+                <p class="text-gray-300">Shop no. 737, Sector 15, Koperkhairane, Navi Mumbai, Maharashtra, India - 400709</p>
+                <p class="text-gray-300">info@qwickmed.com</p>
+                <p class="text-gray-300">+91 91678 45965</p>
+                <div class="flex justify-center md:justify-start space-x-4 mt-4">
+                    <a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300 text-2xl"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300 text-2xl"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300 text-2xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-300 hover:text-emerald-200 transition-colors duration-300 text-2xl"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-gray-500 mt-8 pt-6 border-t border-gray-700">
+            &copy; 2025 MedBuy. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Link to external script.js -->
+    <script src="script.js"></script>
+</body>
+</html>

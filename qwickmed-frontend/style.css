@@ -1,0 +1,43 @@
+/* Custom styles for Inter font and general body styling */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Light grey background */
+    color: #333;
+}
+
+/* Utility classes for better responsiveness and aesthetics */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Custom scrollbar for aesthetic purposes */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #a7f3d0; /* Tailwind emerald-200 */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6ee7b7; /* Tailwind emerald-300 */
+}
+
+/* Styles for pages to be hidden/shown by JavaScript */
+.page {
+    display: block; /* Default to block, JS will hide/show */
+}
+
+.page.hidden {
+    display: none;
+}

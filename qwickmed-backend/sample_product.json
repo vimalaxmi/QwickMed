@@ -1,0 +1,20 @@
+{
+  "_id": "697df00111e220b54c23ff65",
+  "name": "Aldactone T 5 Tablet",
+  "brand": "RPG Life Sciences Ltd",
+  "price": 80.73,
+  "originalPrice": 93,
+  "description": "Contains Spironolactone (50mg) + Torasemide (5mg). Aldactone T 5 Tablet is used for medical treatment...",
+  "sideEffects": "Dizziness, weakness, hyperkalemia, muscle cramps, headache",
+  "drugInteractions": "May increase potassium levels when combined with ACE inhibitors, NSAIDs, or other potassium-sparing diuretics. Avoid concurrent use with lithium.",
+  "indications": "For hypertension, edema associated with congestive heart failure, cirrhosis, or renal disease. Used as a potassium-sparing diuretic.",
+  "category": "Medicine",
+  "image": "/images/Aldactone_100_Tablet.jpg",
+  "prescription": true,
+  "inStock": true,
+  "stock": 59,
+  "saltComposition": "Spironolactone (50mg) + Torasemide (5mg)",
+  "imageSource": "local",
+  "createdAt": "2026-01-31T12:04:01.636Z",
+  "updatedAt": "2026-01-31T12:10:02.777Z"
+}

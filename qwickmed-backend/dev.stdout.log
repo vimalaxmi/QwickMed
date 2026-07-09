@@ -1,0 +1,6274 @@
+
+> qwickmed-backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+!!! SERVER.JS LOADED - DEBUG VERSION !!!
+!!! PRODUCT ROUTES LOADED !!!
+!!! PRODUCT CONTROLLER LOADED !!!
+Server running on port 5000
+MongoDB Connected...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "category": {
+            "$regex": "Human Insulin Basal",
+            "$options": "i"
+          }
+        },
+        {
+          "Category": {
+            "$regex": "Human Insulin Basal",
+            "$options": "i"
+          }
+        },
+        {
+          "sub_category": {
+            "$regex": "Human Insulin Basal",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "al",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml Injection",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+!!! SERVER.JS LOADED - DEBUG VERSION !!!
+!!! PRODUCT ROUTES LOADED !!!
+!!! PRODUCT CONTROLLER LOADED !!!
+Server running on port 5000
+MongoDB Connected...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml Injetion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml Injtion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml Intion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml Ition",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/mltion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/mtion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/ml tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IU/tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40Ition",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 40IUtion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal 4tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basal tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basaltion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Bastion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Bation",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Basation",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman Btion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insuman tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insumantion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insumation",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insumtion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Insution",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Instion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Intion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "Ition",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "tion",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+!!! SERVER.JS LOADED - DEBUG VERSION !!!
+!!! PRODUCT ROUTES LOADED !!!
+!!! PRODUCT CONTROLLER LOADED !!!
+Server running on port 5000
+MongoDB Connected...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "insulin",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+!!! SERVER.JS LOADED - DEBUG VERSION !!!
+!!! PRODUCT ROUTES LOADED !!!
+!!! PRODUCT CONTROLLER LOADED !!!
+Server running on port 5000
+MongoDB Connected...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+!!! SERVER.JS LOADED - DEBUG VERSION !!!
+!!! PRODUCT ROUTES LOADED !!!
+!!! PRODUCT CONTROLLER LOADED !!!
+Server running on port 5000
+MongoDB Connected...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ac",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ace",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "category": {
+            "$regex": "Medicines",
+            "$options": "i"
+          }
+        },
+        {
+          "Category": {
+            "$regex": "Medicines",
+            "$options": "i"
+          }
+        },
+        {
+          "sub_category": {
+            "$regex": "Medicines",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cipl",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cip",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cital",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cita",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "cit",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "ci",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "c",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {}
+Fetching RANDOM products sample...
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "aug",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "au",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}
+!!! GET PRODUCTS CONTROLLER HIT !!!
+[DEBUG] Total products in DB visible to controller: 3000
+Final MongoDB Query: {
+  "$and": [
+    {
+      "$or": [
+        {
+          "name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "productName": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Product": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_name": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "brand": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "Company": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "product_manufactured": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "description": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "medicine_desc": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "saltComposition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        },
+        {
+          "salt_composition": {
+            "$regex": "a",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  ]
+}

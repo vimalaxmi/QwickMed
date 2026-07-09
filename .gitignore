@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+qwickmed-frontend-react/build/
+qwickmed-frontend-react/node_modules/
+qwickmed-backend/node_modules/
+
+all products/
